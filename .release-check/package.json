@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "dependencies": {
+    "bla-agents": "3.10.16"
+  }
+}
